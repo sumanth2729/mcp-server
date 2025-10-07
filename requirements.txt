@@ -1,0 +1,5 @@
+fastapi==0.115.2
+uvicorn==0.30.6
+python-dotenv==1.0.1
+azure-storage-blob==12.21.0
+python-multipart==0.0.6
